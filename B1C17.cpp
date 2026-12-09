@@ -6,7 +6,8 @@ int main() {
     //Output: Tien co phieu (stockCost), tien hoa hong (commission), tong thanh toan (totalPaid)
     //Process:
     //B1: Khai bao cac bien luu so luong, gia co phieu, ty le hoa hong va cac khoan tien
-    double shares, stockPrice, commissionRate, stockCost, commission, totalPaid;
+    int shares;
+    double stockPrice, commissionRate, stockCost, commission, totalPaid;
     //B2: Gan gia tri
     shares = 750;
     stockPrice = 35.00;

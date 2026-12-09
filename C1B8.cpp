@@ -6,8 +6,7 @@ int main() {
     //Output: Gia tung mon, tam tinh (subtotal), tien thue (taxAmount), tong phai tra (total)
     //Process:
     //B1: Khai báo các biến kiểu số thực double
-    double item1, item2, item3, item4, item5, taxRate;
-    double subtotal, taxAmount, total;
+    double item1, item2, item3, item4, item5, taxRate, subtotal, taxAmount, total;
     //B2: Gán giá trị
     item1 = 15.59;
     item2 = 24.59;

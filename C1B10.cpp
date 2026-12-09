@@ -6,7 +6,7 @@ int main() {
     //Output: So dam tren moi gallon - mpg
     //Process:
     //B1: Khai bao cac bien luu dung tich xang, quang duong va so dam moi gallon
-    double gallons, miles, mpg;
+    int gallons, miles, mpg;
     //B2: Gán giá trị
     gallons = 15;
     miles = 375;

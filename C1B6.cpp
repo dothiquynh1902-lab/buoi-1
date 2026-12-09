@@ -6,14 +6,15 @@ int main() {
     //Output: Tong thanh toan hang nam - annualPay
     //Process:
     //B1: Khai báo các biến lưu tiền lương mỗi kỳ, số kỳ lương và tổng lương năm
-    double payPerPeriod, numberOfPeriods, annualPay;
+    double payAmount, annualPay;
+    int payPeriods;
     //B2: Gán giá trị
-    payPerPeriod = 2200.0;
-    numberOfPeriods = 26;
+    payAmount = 2200.0;
+    payPeriods = 26;
     //B3: Tính toán
-    annualPay = payPerPeriod * numberOfPeriods;
+    annualPay = payAmount * payPeriods;
     //B4: Hiển thị kết quả
     cout << "Tong thanh toan hang nam: $" << annualPay << endl;
 
     return 0;
-}DS
+}
