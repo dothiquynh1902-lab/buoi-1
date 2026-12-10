@@ -8,17 +8,15 @@ int main() {
     //B1: Khai bao va gan gia tri cho cac bien thong tin ca nhan
     string name, address, city, zipCode, phone, major;
     //B2: Gán giá trị
-    name = "John Doe";
-    address = "123 Main St";
-    city = "Anytown";
-    zipCode = "12345";
-    phone = "555-1234";
-    major = "Computer Science";
+    name = "Do Thi Quynh";
+    address = "So 34, Xom Sung, Binh Minh";
+    city = "Ha Noi";
+    phone = "0869539824";
+    major = "Cong Nghe Thong Tin";
     //B3: In kết quả
     cout << "Ten: " << name << endl;
     cout << "Dia chi: " << address << endl;
     cout << "Thanh pho: " << city << endl;
-    cout << "ZIP code: " << zipCode << endl;
     cout << "So dien thoai: " << phone << endl;
     cout << "Chuyen nganh: " << major << endl;
     return 0;
